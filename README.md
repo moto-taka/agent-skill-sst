@@ -6,10 +6,10 @@ Comprehensive SST (Serverless Stack) v3 documentation as an AI agent skill. Cove
 
 ```bash
 # Install with npx skills CLI
-npx skills add takahashimotoki/agent-skill-sst
+npx skills add moto-taka/agent-skill-sst
 
 # Or install for a specific agent
-npx skills add takahashimotoki/agent-skill-sst -a claude-code
+npx skills add moto-taka/agent-skill-sst -a claude-code
 ```
 
 ## What's Included
